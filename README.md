@@ -204,17 +204,17 @@ My work sits directly between research and the terminal:
 
 | Language | Percent |
 |---|---:|
-| Python | 51.33% |
-| HTML | 23.20% |
-| JavaScript | 12.57% |
-| CSS | 6.47% |
-| TypeScript | 5.54% |
-| Shell | 0.36% |
-| PowerShell | 0.31% |
+| Python | 52.85% |
+| HTML | 22.47% |
+| JavaScript | 12.17% |
+| CSS | 6.26% |
+| TypeScript | 5.37% |
+| Shell | 0.35% |
+| PowerShell | 0.30% |
+| Makefile | 0.08% |
 | YARA | 0.07% |
 | C | 0.07% |
-| Makefile | 0.06% |
 
-_Total bytes counted: 6,385,047_
+_Total bytes counted: 6,594,166_
 
 <!--LANGUAGE_SUMMARY_END-->
